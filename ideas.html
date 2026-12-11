@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIE · Idées</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+  <header id="site-header"></header>
+
+  <div class="page-head">
+    <h1 class="page-title" data-i18n="ideasH"></h1>
+    <p class="lead" data-i18n="ideasLead"></p>
+  </div>
+
+  <div id="notice" class="notice" role="status" hidden></div>
+
+  <main class="content">
+    <form id="ideaForm" class="composer">
+      <div class="field">
+        <label for="ideaTitle" data-i18n="ideaLabel"></label>
+        <input id="ideaTitle" type="text" required minlength="3" maxlength="80" autocomplete="off" data-i18n-ph="ideaPh">
+      </div>
+      <div class="row-submit">
+        <div class="field">
+          <label for="ideaCat" data-i18n="catLabel"></label>
+          <select id="ideaCat"></select>
+        </div>
+        <button class="btn" type="submit" data-i18n="propose"></button>
+      </div>
+      <p class="form-msg" id="ideaMsg" role="status"></p>
+    </form>
+
+    <div class="controls">
+      <div class="chips" id="ideaFilters" role="group"></div>
+      <select id="ideaSort" class="sort" aria-label="Trier"></select>
+    </div>
+    <div id="ideaList"></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ideas.js"></script>
+</body>
+</html>

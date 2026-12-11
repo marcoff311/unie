@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIE · Avis</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+  <header id="site-header"></header>
+
+  <div class="page-head">
+    <h1 class="page-title" data-i18n="fbH"></h1>
+    <p class="lead" data-i18n="fbLead"></p>
+  </div>
+
+  <div id="notice" class="notice" role="status" hidden></div>
+
+  <main class="content">
+    <form id="fbForm" class="composer">
+      <div class="row2">
+        <div class="field">
+          <label for="fbName" data-i18n="nameLabel"></label>
+          <input id="fbName" type="text" maxlength="40" autocomplete="off" data-i18n-ph="namePh">
+        </div>
+        <div class="field">
+          <label for="fbCat" data-i18n="catLabel"></label>
+          <select id="fbCat"></select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fbText" data-i18n="msgLabel"></label>
+        <textarea id="fbText" required minlength="5" maxlength="500" data-i18n-ph="msgPh"></textarea>
+      </div>
+      <div class="form-foot">
+        <span class="counter" id="fbCount">0 / 500</span>
+        <button class="btn" type="submit" data-i18n="send"></button>
+      </div>
+      <p class="form-msg" id="fbMsg" role="status"></p>
+    </form>
+
+    <div id="fbList"></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/feedback.js"></script>
+</body>
+</html>
